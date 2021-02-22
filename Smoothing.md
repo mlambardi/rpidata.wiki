@@ -14,4 +14,6 @@ This is the optimal tuning in some suitable sense. Then smooth the series:
 
 `for (i in 2:length(y)) y[i] <- y[i-1] + k*(y[i] - y[i-1])`
 
-The result is a less shaky data series, possibly de-noised. Rather remarkably, now y can be a better predictor in regression analysis.
+The result is a less shaky data series, possibly de-noised. Rather remarkably, now y can be a better predictor in regression analysis. Predictions using it are less shaky, as well.
+
+![abc](https://raw.githubusercontent.com/mlambardi/rpidata/main/lmsmo.png)
