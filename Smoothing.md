@@ -16,4 +16,4 @@ This is the optimal tuning in some suitable sense. Then smooth the series:
 
 The result is a less shaky data series, possibly de-noised. Rather remarkably, now y can be a better predictor in regression analysis. Predictions using it are less shaky, as well.
 
-![abc](https://raw.githubusercontent.com/mlambardi/rpidata/main/lmsmo.png)
+![Time series with linear model predictions, based on denoised input](https://raw.githubusercontent.com/mlambardi/rpidata/main/lmsmo.png)
